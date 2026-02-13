@@ -1,0 +1,28 @@
+{
+  "quotes": [
+    {
+      "id": 1,
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": 2,
+      "text": "The most disrespected person in the world is the one you will become.",
+      "author": "Bill Gates",
+      "category": "sweet"
+    },
+    {
+      "id": 3,
+      "text": "Dark humor is like food. Not everyone gets it.",
+      "author": "Unknown",
+      "category": "dark"
+    },
+    {
+      "id": 4,
+      "text": "I'm not saying I'm Batman, but have you ever seen me and Batman in the same room?",
+      "author": "Anonymous",
+      "category": "sarcastic"
+    }
+  ]
+}
